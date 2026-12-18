@@ -1,0 +1,12 @@
+# Core (runs fully offline with deterministic fallbacks)
+pydantic>=2.6
+numpy
+tiktoken
+langgraph
+langchain-core
+mcp>=2.0
+fastapi
+uvicorn
+httpx
+redis
+pytest

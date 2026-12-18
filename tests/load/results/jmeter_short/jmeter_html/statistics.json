@@ -1,0 +1,50 @@
+{
+  "POST /query (endurance)" : {
+    "transaction" : "POST /query (endurance)",
+    "sampleCount" : 300,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 8.243333333333329,
+    "medianResTime" : 8.0,
+    "minResTime" : 7.0,
+    "maxResTime" : 10.0,
+    "pct1ResTime" : 9.0,
+    "pct2ResTime" : 9.0,
+    "pct3ResTime" : 10.0,
+    "throughput" : 15.511892450879007,
+    "receivedKBytesPerSec" : 23.000016158221303,
+    "sentKBytesPerSec" : 3.4189786388314376
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 3135,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 22.215311004784702,
+    "medianResTime" : 17.0,
+    "minResTime" : 6.0,
+    "maxResTime" : 239.0,
+    "pct1ResTime" : 40.0,
+    "pct2ResTime" : 49.0,
+    "pct3ResTime" : 97.91999999999962,
+    "throughput" : 63.67162905944716,
+    "receivedKBytesPerSec" : 94.49875014597761,
+    "sentKBytesPerSec" : 14.033744789233706
+  },
+  "POST /query (sustained)" : {
+    "transaction" : "POST /query (sustained)",
+    "sampleCount" : 2835,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 23.693827160493864,
+    "medianResTime" : 19.0,
+    "minResTime" : 6.0,
+    "maxResTime" : 239.0,
+    "pct1ResTime" : 41.0,
+    "pct2ResTime" : 50.0,
+    "pct3ResTime" : 102.63999999999987,
+    "throughput" : 96.46138142225247,
+    "receivedKBytesPerSec" : 143.17845009994895,
+    "sentKBytesPerSec" : 21.26085217123171
+  }
+}

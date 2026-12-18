@@ -1,0 +1,118 @@
+{
+ "max_hops": 3,
+ "n": 12,
+ "context_recall": 1.0,
+ "recall_single_hop": 1.0,
+ "multihop_accuracy": 1.0,
+ "faithfulness": 1.0,
+ "cases": [
+  {
+   "id": "S1",
+   "hops": 1,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 9
+  },
+  {
+   "id": "S2",
+   "hops": 1,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 5
+  },
+  {
+   "id": "S3",
+   "hops": 1,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 1
+  },
+  {
+   "id": "S4",
+   "hops": 1,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 2
+  },
+  {
+   "id": "S5",
+   "hops": 1,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 9
+  },
+  {
+   "id": "M1",
+   "hops": 2,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 11
+  },
+  {
+   "id": "M2",
+   "hops": 2,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 5
+  },
+  {
+   "id": "M3",
+   "hops": 2,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 10
+  },
+  {
+   "id": "M4",
+   "hops": 2,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 2
+  },
+  {
+   "id": "M5",
+   "hops": 2,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 5
+  },
+  {
+   "id": "T1",
+   "hops": 3,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 9
+  },
+  {
+   "id": "T2",
+   "hops": 3,
+   "recall": 1.0,
+   "complete": true,
+   "faithful": true,
+   "missing": [],
+   "n_triples": 5
+  }
+ ]
+}

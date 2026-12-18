@@ -1,0 +1,4 @@
+{"resourceType":"MedicationKnowledge","id":"mk-rivaroxaban","code":{"text":"Rivaroxaban"},
+ "contraindication":[{"display":"Ketoconazole"}],
+ "relatedMedicationKnowledge":[{"type":"interacts_with","reference":"Ketoconazole"}],
+ "indication":"Atrial fibrillation (I48.91)","note":"Dose adjustment required in CKD stage 4 (N18.4)."}

@@ -1,0 +1,8 @@
+# Optional production extras: real embeddings, HNSW, Azure OpenAI/Cosmos/Blob
+-r requirements.txt
+sentence-transformers
+hnswlib
+langchain-openai
+azure-storage-blob
+azure-cosmos
+azure-identity

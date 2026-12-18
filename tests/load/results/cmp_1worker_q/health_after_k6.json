@@ -1,0 +1,1 @@
+{"status":"ok","embedder":"hashing-fallback","cache_backend":"memory","llm":"extractive-stub","sre":{"p95_ms":9933.53,"n":250,"breaker":"half_open","max_hops":1,"fallback_model":false,"errors":{"429":0,"cosmos_429":0}},"tenant":"hospital_001","pid":76076,"shared_state":"process-local"}

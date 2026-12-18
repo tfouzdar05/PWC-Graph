@@ -1,0 +1,10 @@
+.env
+.local*/
+__pycache__/
+*.pyc
+.venv/
+jmeter.log
+tests/load/results/*/server.log
+tests/load/results/*/k6_stdout.txt
+tests/load/results/*/redis.log
+tests/load/results/*/jmeter_stdout.txt

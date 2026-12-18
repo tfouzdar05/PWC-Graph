@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Healthcare Graph RAG</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><h1>Healthcare Graph RAG <span>LangGraph · MCP · SRE/RCA</span></h1>
+<nav id="tabs">
+ <button data-tab="ask" class="active">Ask</button>
+ <button data-tab="graph">Knowledge Graph 3D</button>
+ <button data-tab="dag">LangGraph DAG</button>
+ <button data-tab="ops">Observability · SRE · RCA</button>
+</nav><div id="health"></div></header>
+
+<main>
+<section id="tab-ask" class="tab active">
+ <form id="askForm"><input id="q" placeholder="e.g. Does Xarelto need prior authorization for CKD stage 4?" autocomplete="off">
+ <button type="submit">Ask</button></form>
+ <div class="chips" id="samples"></div>
+ <div id="result" class="card hidden">
+  <div id="badges"></div><pre id="answer"></pre>
+  <div class="grid2"><div><h3>Token optimisation</h3><div id="tokens"></div></div><div><h3>Stage latency (ms)</h3><div id="timings"></div></div></div>
+  <button id="showInGraph" class="link">Show retrieved subgraph in 3D graph →</button>
+ </div>
+</section>
+
+<section id="tab-graph" class="tab">
+ <div id="graphWrap">
+  <div id="graphCanvas"></div>
+  <aside id="graphPanel">
+   <div id="graphStats"></div>
+   <h3>Legend</h3><div id="legend"></div>
+   <h3>View</h3>
+   <label><input type="checkbox" id="optLabels" checked> node labels</label>
+   <label><input type="checkbox" id="optEdgeLabels"> edge labels</label>
+   <label><input type="checkbox" id="optRotate" checked> auto-rotate</label>
+   <label>Neighbourhood hops <select id="optHops"><option>1</option><option selected>2</option><option>3</option></select></label>
+   <button id="resetView" class="link">Reset selection / view</button>
+   <h3>Selection</h3><div id="nodeInfo" class="muted">Click a sphere to inspect it and highlight its neighbourhood. Drag to rotate, scroll to zoom.</div>
+  </aside>
+  <div id="tip" class="hidden"></div>
+ </div>
+</section>
+
+<section id="tab-dag" class="tab"><div class="card"><div id="dagNote" class="muted"></div><div id="dagWrap"></div></div></section>
+
+<section id="tab-ops" class="tab">
+ <div class="actions"><button id="loadSample" class="link">Run 8 sample queries</button><span id="loadMsg" class="muted"></span></div>
+ <div id="kpis" class="kpis"></div>
+ <div class="grid2">
+  <div class="card"><h3>SRE agent</h3><div id="sre"></div></div>
+  <div class="card"><h3>Hyperparameters</h3><div id="hp"></div></div>
+ </div>
+ <div class="card"><h3>Recent requests</h3><div id="traces"></div></div>
+ <div class="card"><h3>Latest RCA report</h3><pre id="rca" class="muted">No incident has been escalated yet.</pre></div>
+</section>
+</main>
+<script src="/static/vendor/three.min.js"></script>
+<script src="/static/graph3d.js"></script>
+<script src="/static/app.js"></script>
+</body></html>

@@ -1,0 +1,14 @@
+[
+ {"id":"S1","hops":1,"q":"What prior authorization policy applies to Xarelto?","gold":["drug:rivaroxaban-REQUIRES_POLICY->policy:pa-114"]},
+ {"id":"S2","hops":1,"q":"Which enzyme does fluconazole inhibit?","gold":["drug:fluconazole-INHIBITS->enzyme:cyp2c9"]},
+ {"id":"S3","hops":1,"q":"Which billing policy covers CPT 93793?","gold":["code:cpt93793-REIMBURSED_UNDER->policy:bp-210"]},
+ {"id":"S4","hops":1,"q":"What does policy HIPAA-164.514 govern?","gold":["policy:hipaa-164.514-GOVERNS->phi:identifiers"]},
+ {"id":"S5","hops":1,"q":"What is rivaroxaban contraindicated with?","gold":["drug:rivaroxaban-CONTRAINDICATED_WITH->drug:ketoconazole"]},
+ {"id":"M1","hops":2,"q":"Does the Xarelto prior authorization depend on CKD stage 4?","gold":["drug:rivaroxaban-REQUIRES_POLICY->policy:pa-114","policy:pa-114-APPLIES_TO->cond:ckd4"]},
+ {"id":"M2","hops":2,"q":"Amiodarone interacts with which anticoagulant, and what policy does that anticoagulant need?","gold":["drug:amiodarone-INTERACTS_WITH->drug:warfarin","drug:warfarin-REQUIRES_POLICY->policy:pa-001"]},
+ {"id":"M3","hops":2,"q":"What happens when warfarin is co-prescribed with fluconazole, and which enzyme is involved?","gold":["drug:warfarin-INTERACTS_WITH->drug:fluconazole","drug:fluconazole-INHIBITS->enzyme:cyp2c9"]},
+ {"id":"M4","hops":2,"q":"Which policy does Eliquis need and which condition does it apply to?","gold":["drug:apixaban-REQUIRES_POLICY->policy:pa-120","policy:pa-120-APPLIES_TO->cond:afib"]},
+ {"id":"M5","hops":2,"q":"Starting from fluconazole, which anticoagulant interacts with it and what policy applies to it?","gold":["drug:warfarin-INTERACTS_WITH->drug:fluconazole","drug:warfarin-REQUIRES_POLICY->policy:pa-001"]},
+ {"id":"T1","hops":3,"q":"Starting from Xarelto, which condition does its policy apply to, and which other anticoagulant needs dose adjustment for that condition?","gold":["drug:rivaroxaban-REQUIRES_POLICY->policy:pa-114","policy:pa-114-APPLIES_TO->cond:ckd4","drug:warfarin-DOSE_ADJUSTED_FOR->cond:ckd4"]},
+ {"id":"T2","hops":3,"q":"Amiodarone affects an anticoagulant that interacts with an azole antifungal; which enzyme does that azole inhibit?","gold":["drug:amiodarone-INTERACTS_WITH->drug:warfarin","drug:warfarin-INTERACTS_WITH->drug:fluconazole","drug:fluconazole-INHIBITS->enzyme:cyp2c9"]}
+]
